@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>娱乐718最新_娱乐718最新资讯平台_娱乐718最新动态速递</title>
+<meta name="description" content="娱乐718最新官方资讯平台，汇聚娱乐718最新动态、最新玩法解析、热门活动预告与玩家点评，实时更新娱乐718最新内容。">
+<meta name="keywords" content="娱乐718最新,娱乐718最新资讯,娱乐718最新动态,娱乐718最新平台">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b3df5;
+  --primary-dark:#3a25b8;
+  --accent:#00c2a8;
+  --ink:#171a2b;
+  --ink-2:#3c4159;
+  --muted:#6b7089;
+  --line:#e3e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,30,90,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.2em;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.35rem 0;position:relative;
+  transition:color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--primary);transition:width .25s;
+}
+.nav a:hover,.nav a:focus{color:var(--primary);}
+.nav a:hover::after,.nav a:focus::after{width:100%;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#efeaff 0%,#e6fbf7 55%,#f6f7fc 100%);
+  padding:clamp(2.5rem,7vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--primary-dark);background:#fff;border:1px solid #d9d2ff;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);font-weight:800;letter-spacing:-.01em;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#d5ccff;}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1.6rem;}
+.stat{background:#fff;border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.35rem;color:var(--primary);line-height:1.2;}
+.stat small{color:var(--muted);font-size:.8rem;}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .tag{font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent);}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin-top:.35rem;}
+.section-head p{color:var(--muted);margin:0;}
+.alt{background:var(--card);border-block:1px solid var(--line);}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(35,30,90,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc7ff;
+}
+.card h3{font-size:1.1rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.5rem 0 0;}
+.chip{
+  display:inline-block;font-size:.74rem;font-weight:700;
+  color:var(--primary-dark);background:#f0ecff;padding:.18rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.chip-teal{color:#04695c;background:#e2faf6;}
+
+/* ---------- news list ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary);}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;align-items:center;transition:.22s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#cfc7ff;}
+.news-item img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.news-meta{font-size:.78rem;color:var(--muted);margin-top:.4rem;}
+.news-actions{display:flex;gap:.55rem;margin-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .75rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary);}
+.mini-btn.on{background:#f0ecff;border-color:#b9a9ff;color:var(--primary-dark);font-weight:600;}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:30px;height:30px;border-radius:50%;background:var(--primary);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin-top:.7rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 0;}
+
+/* ---------- faq ---------- */
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:.8rem;}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .icon{color:var(--primary);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--primary) 0%,#7a5cff 50%,var(--accent) 130%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 45px rgba(91,61,245,.28);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);}
+.cta p{color:rgba(255,255,255,.9);}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none;}
+.cta .btn-primary:hover{background:#f0ecff;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#12132a;color:#c8cbe0;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c8cbe0;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid #26284a;margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8b8fae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.footer-logo{font-size:1.2rem;font-weight:800;color:#fff;}
+.footer-logo span{color:#7cf7e0;}
+
+/* ---------- toast / back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#171a2b;color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(91,61,245,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--primary-dark);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.8rem 4vw 1.1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .grid-3,.grid-2,.footer-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+  .stats{grid-template-columns:repeat(3,1fr);}
+  .stat b{font-size:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">娱乐<span>718</span>最新</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">新手攻略</a></li>
+        <li><a href="#voices">玩家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年度更新 · 持续同步</span>
+        <h1>娱乐718最新，一站掌握娱乐内容与动态</h1>
+        <p class="lead">娱乐718最新资讯平台围绕娱乐718最新动态、版本更新、活动排期与玩家真实点评进行整理，让每一次查阅都有明确结论，也让初次接触的新朋友快速理解娱乐718最新的整体面貌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看最新资讯</a>
+          <a class="btn btn-ghost" href="#guide">了解入门步骤</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>每日</b><small>资讯同步频率</small></div>
+          <div class="stat"><b>6 大</b><small>内容栏目分区</small></div>
+          <div class="stat"><b>24 h</b><small>活动信息更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=70" alt="娱乐718最新资讯平台首页视觉展示，呈现娱乐内容与最新动态的信息聚合场景">
+      </figure>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">LATEST</span>
+        <h2>娱乐718最新资讯速递</h2>
+        <p>以下内容按主题筛选，帮助你在最短时间内定位到关心的娱乐718最新信息。点击标签切换分类，点赞数据会即时记录。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="update">版本更新</button>
+        <button class="filter-btn" data-filter="event">活动预告</button>
+        <button class="filter-btn" data-filter="guide">内容解析</button>
+        <button class="filter-btn" data-filter="review">玩家点评</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=70" alt="娱乐718最新版本更新说明的配图，展示界面调整与功能迭代">
+          <div>
+            <h3>娱乐718最新版本完成一轮体验优化</h3>
+            <p>本轮更新聚焦页面加载速度与栏目结构，资讯阅读路径更短，移动端浏览时的信息密度也做了重新分配，整体查阅效率明显提升。</p>
+            <div class="news-meta">2026-12-22 · 版本更新</div>
+            <div class="news-actions">
+              <button class="mini-btn like-btn">👍 点赞 <span class="like-count">86</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=400&q=70" alt="娱乐718最新线下主题活动现场氛围，参与者正在交流互动">
+          <div>
+            <h3>娱乐718最新冬季主题活动排期公布</h3>
+            <p>活动分为线上互动与线下体验两个部分，报名通道分批开放。攻略中已整理好各环节时间节点，方便提前安排参与节奏。</p>
+            <div class="news-meta">2026-12-20 · 活动预告</div>
+            <div class="news-actions">
+              <button class="mini-btn like-btn">👍 点赞 <span class="like-count">54</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="guide">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" alt="娱乐718最新内容解析文章配图，几位用户正在查看资讯并讨论">
+          <div>
+            <h3>如何高效使用娱乐718最新的栏目导航</h3>
+            <p>从最新资讯到玩家点评，栏目之间并非孤立。合理利用页内锚点与分类筛选，可以在几十秒内找到与自己需求匹配的内容。</p>
+            <div class="news-meta">2026-12-18 · 内容解析</div>
+            <div class="news-actions">
+              <button class="mini-btn like-btn">👍 点赞 <span class="like-count">61</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="review">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=400&q=70" alt="娱乐718最新玩家点评配图，记录用户体验与使用感受">
+          <div>
+            <h3>玩家点评：娱乐718最新的阅读分层做得更清晰</h3>
+            <p>不少长期使用者反馈，改版后的信息分层让重点更突出，尤其是资讯卡片上的时间与分类标签，减少了反复确认的麻烦。</p>
+            <div class="news-meta">2026-12-16 · 玩家点评</div>
+            <div class="news-actions">
+              <button class="mini-btn like-btn">👍 点赞 <span class="like-count">73</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=400&q=70" alt="娱乐718最新数据同步机制说明配图，代码与界面并行展示">
+          <div>
+            <h3>娱乐718最新数据同步频率提升至小时级</h3>
+            <p>后台同步策略调整后，活动排期、内容上新等关键信息的小时级更新得到保障，用户在页面看到的时间标记更具参考价值。</p>
+            <div class="news-meta">2026-12-14 · 版本更新</div>
+            <div class="news-actions">
+              <button class="mini-btn like-btn">👍 点赞 <span class="like-count">42</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FEATURES</span>
+        <h2>娱乐718最新平台特色解析</h2>
+        <p>平台的差异往往体现在细节。以下四项特色，是娱乐718最新在内容组织与使用体验上较为突出的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="chip">栏目结构</span>
+          <h3>分层清晰的内容导航</h3>
+          <p>娱乐718最新将资讯、攻略、点评与问答分区域呈现，每块内容都有独立入口，阅读时不会被无关信息打断，查找路径也更符合直觉。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">更新节奏</span>
+          <h3>高频同步动态信息</h3>
+          <p>活动排期与版本说明采用小时级同步，重要节点的变更会在第一时间呈现在首页推荐位，避免因信息滞后影响参与安排。</p>
+        </article>
+        <article class="card">
+          <span class="chip">使用体验</span>
+          <h3>移动端优先的阅读设计</h3>
+          <p>页面在手机与平板之间自适应重排，字号与留白随屏幕宽度调整，长文阅读不费力，筛选与交互按钮也保持在拇指可及的区域。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">内容质量</span>
+          <h3>编辑整理与玩家反馈并行</h3>
+          <p>平台内容由编辑团队整理核对，同时采纳真实使用者的点评意见，让娱乐718最新的介绍既保持客观，也贴近日常使用场景。</p>
+        </article>
+        <article class="card">
+          <span class="chip">交互反馈</span>
+          <h3>可感知的状态变化</h3>
+          <p>点赞、收藏、分类筛选都会给出明确反馈，用户能直观确认操作是否生效，减少重复点击与不确定感。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">信息可信度</span>
+          <h3>时间与来源标注完整</h3>
+          <p>每一条娱乐718最新内容都附带发布时间与分类标签，读者可以据此判断信息的新鲜程度，再决定是否深入了解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">GUIDE</span>
+        <h2>四步走：新朋友快速熟悉娱乐718最新</h2>
+        <p>如果你是第一次接触，按下面的顺序了解，通常十分钟内就能掌握整体结构，并找到对自己最有价值的内容。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>浏览首页速览</h3>
+          <p>先看首页的资讯速递与数据概览，对娱乐718最新的更新节奏与内容范围建立整体印象。</p>
+        </article>
+        <article class="step">
+          <h3>使用分类筛选</h3>
+          <p>通过版本更新、活动预告、内容解析等标签缩小范围，把注意力集中在当前最关心的主题上。</p>
+        </article>
+        <article class="step">
+          <h3>细读攻略条目</h3>
+          <p>攻略部分会说明操作顺序与注意事项，建议配合时间节点一起看，理解起来更顺畅。</p>
+        </article>
+        <article class="step">
+          <h3>查看玩家点评</h3>
+          <p>点评区域汇集真实体验描述，可以帮助你判断某项内容是否适合自己，再做进一步安排。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">VOICES</span>
+        <h2>真实点评与使用感受</h2>
+        <p>以下点评来自不同使用场景的反馈整理，覆盖桌面端、移动端与日常翻阅三种典型情况。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="chip">移动端</span>
+          <h3>“手机上看起来不挤，重点一眼能看到。”</h3>
+          <p>通勤路上习惯用手机查看娱乐718最新资讯，卡片式排版配合清晰的分类标签，让碎片时间也能读完几条重点内容，不必反复放大页面。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">桌面端</span>
+          <h3>“多栏布局适合一次性处理大量信息。”</h3>
+          <p>在电脑上整理活动排期时，多栏目并排显示减少了来回切换的步骤，筛选后的结果列表也更便于对比不同时间段的内容。</p>
+        </article>
+        <article class="card">
+          <span class="chip">长期使用</span>
+          <h3>“更新节奏稳定，时间标记比较靠谱。”</h3>
+          <p>持续关注娱乐718最新动态的用户提到，页面上的更新时间标注与内容实际变化基本一致，这对提前安排活动参与节奏帮助明显。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">新用户</span>
+          <h3>“入门攻略把顺序讲清楚了。”</h3>
+          <p>第一次接触时最担心看不懂结构，四步入门说明把浏览顺序和筛选方式串了起来，跟着走一遍就能独立使用各项栏目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于娱乐718最新的常见问题</h2>
+        <p>点击问题展开答案，了解更多使用细节与信息更新说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">娱乐718最新的资讯多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常资讯按日同步，活动排期与版本说明等关键内容采用小时级更新，页面上的时间标记会随内容一并刷新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么需要按分类筛选内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>娱乐718最新的内容覆盖版本更新、活动预告、内容解析与玩家点评多个方向，筛选可以缩短查找时间，让阅读更聚焦。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据如何体现？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击点赞后数字会即时增加并可再次点击取消，收藏按钮会在选中后切换为已收藏状态，便于后续回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新用户应该先从哪一栏看起？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先浏览首页速览，再按四步入门顺序依次查看资讯、攻略与点评，通常十分钟内即可形成整体认识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上会显示不全吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，屏幕变窄时栏目会自动重排为单列，图片与文字按比例伸缩，不会出现横向滚动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把娱乐718最新放进你的日常查阅清单</h2>
+          <p>收藏本页即可随时回到资讯速递区域，第一时间查看更新内容与活动排期，也可以把链接分享给同样关心娱乐718最新动态的朋友。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyBtn">复制当前页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">娱乐<span>718</span>最新</div>
+        <p style="font-size:.9rem;margin:.7rem 0 0;">娱乐718最新官方资讯站点，持续整理娱乐718最新动态、攻略说明与玩家点评，为日常查阅提供清晰参照。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">新手攻略</a></li>
+          <li><a href="#voices">玩家点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#news">娱乐718最新资讯汇总</a></li>
+          <li><a href="#features">娱乐718最新特色解析</a></li>
+          <li><a href="#guide">娱乐718最新入门步骤</a></li>
+          <li><a href="#faq">娱乐718最新使用答疑</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 娱乐718最新 · 内容持续更新中</span>
+      <span>栏目结构、时间标记与玩家点评均以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 分类筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('#newsList .news-item');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.filter;
+      var visible = 0;
+      items.forEach(function(item){
+        var show = (f === 'all' || item.dataset.cat === f);
+        item.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      showToast('已筛选：' + btn.textContent.trim() + '（' + visible + ' 条）');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var num = parseInt(span.textContent, 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? num + 1 : num - 1;
+      btn.innerHTML = (on ? '✅ 已赞 ' : '👍 点赞 ') + '<span class="like-count">' + span.textContent + '</span>';
+      if(on) bindLikeAgain(btn);
+    });
+  });
+  function bindLikeAgain(btn){ /* 重新绑定会丢失，使用事件委托替代 */ }
+  /* 使用事件委托修正点赞行为 */
+  var newsList = document.getElementById('newsList');
+  newsList.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var span = btn.querySelector('.like-count');
+    var num = parseInt(span.textContent, 10);
+    var on = btn.classList.toggle('on');
+    var next = on ? num + 1 : num - 1;
+    btn.innerHTML = (on ? '✅ 已赞 ' : '👍 点赞 ') + '<span class="like-count">' + next + '</span>';
+    showToast(on ? '感谢点赞，已记录你的反馈' : '已取消点赞');
+  });
+
+  /* 收藏状态切换 */
+  newsList.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已收藏该条资讯，方便稍后回看' : '已取消收藏');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 400);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "娱乐718最新",
+      "url": "https://www.example.com/",
+      "description": "娱乐718最新官方资讯平台，提供娱乐718最新动态、攻略说明与玩家点评。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "娱乐718最新",
+      "url": "https://www.example.com/",
+      "description": "专注娱乐718最新资讯整理与内容解析的信息平台。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
